@@ -1,0 +1,19 @@
+halfdome	Half Dome at night	Mountains and desert	Pexels photo 2440024, Pexels licence
+yosemite	Yosemite valley	Mountains and desert	photo by Aniket Deole, Unsplash licence
+granite	Granite ridges	Mountains and desert	Unsplash photo from before June 2017, public domain (CC0)
+himalaya	Mountain dawn	Mountains and desert	by Andy Betts, from KDE Plasma wallpapers, licence CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0). Cropped, shaded and cut out for the clock, shared under the same licence
+seaarch	Sea arch	Sea and sky	by Ryan Gorley with work of Brendon Porter, from elementary OS, licence CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0). Cropped, shaded and cut out for the clock, shared under the same licence
+aurora	Northern lights	Sea and sky	by Ryan Gorley with work of Brendon Porter, from elementary OS, licence CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0). Cropped, shaded and cut out for the clock, shared under the same licence
+boats	Boats at sunset	Sea and sky	photo by Ian Hex, from KDE Plasma wallpapers, licence LGPL v3 (gnu.org/licenses/lgpl-3.0). Cropped and cut out for the clock, shared under the same licence
+pier	Pier at sunset	Sea and sky	Unsplash photo from before June 2017, public domain (CC0)
+osprey	Osprey	Animals	Budgie Desktop backgrounds collection, public domain (CC0)
+heron	Heron	Animals	Budgie Desktop backgrounds collection, public domain (CC0)
+shrike	Shrike	Animals	Budgie Desktop backgrounds collection, public domain (CC0)
+otter	Otter	Animals	Budgie Desktop backgrounds collection, public domain (CC0)
+colosseum	Colosseum	Cities	Budgie Desktop backgrounds collection, public domain (CC0)
+pastel	Pastel tower	Cities	photo by Viktor Forgacs, Unsplash licence
+milan	Milan tower	Cities	Budgie Desktop backgrounds collection, public domain (CC0)
+capsule	Space capsule	Space	photo by SpaceX, Unsplash photo from before June 2017, public domain (CC0)
+dahlia	Pink dahlia	Flowers and art	photo by Tj Holowaychuk, Unsplash licence
+scarlet	Scarlet tree	Flowers and art	by axo1otl, from KDE Plasma wallpapers, licence CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0). Cropped, shaded and cut out for the clock, shared under the same licence
+rocket	Rocket landing	Flowers and art	by Louis Durrant, from KDE Plasma wallpapers, licence CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0). Cropped, shaded and cut out for the clock, shared under the same licence

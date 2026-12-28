@@ -26,3 +26,11 @@ All pictures were cropped, and some were shaded or had their sky extended.
 | Pink dahlia | photo by Tj Holowaychuk, Unsplash licence |
 | Scarlet tree | by axo1otl, from KDE Plasma wallpapers, licence CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0). Cropped, shaded and cut out for the clock, shared under the same licence |
 | Rocket landing | by Louis Durrant, from KDE Plasma wallpapers, licence CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0). Cropped, shaded and cut out for the clock, shared under the same licence |
+| Champions 2025/26 | photo by Chensiyuan, Wikimedia Commons, licence CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0). Cropped, shaded and cut out for the clock, shared under the same licence |
+| Bukayo Saka | photo by Chensiyuan, Wikimedia Commons, licence CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0). Cropped, shaded and cut out for the clock, shared under the same licence |
+| Declan Rice at the Emirates | photo by Timmy96, Wikimedia Commons, public domain (CC0) |
+| The Emirates at night | photo by Ed g2s, Wikimedia Commons, licence CC BY-SA 3.0 (creativecommons.org/licenses/by-sa/3.0). Cropped, shaded and cut out for the clock, shared under the same licence |
+| Under the floodlights | photo by JiaqiDerKrasse, Wikimedia Commons, licence CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0). Cropped, shaded and cut out for the clock, shared under the same licence |
+| Thierry Henry statue | photo by Bryn Holmes, Geograph Britain and Ireland, licence CC BY-SA 2.0 (creativecommons.org/licenses/by-sa/2.0). Cropped, shaded and cut out for the clock, shared under the same licence |
+
+The Arsenal pictures are fan photos. This folder has no connection with the club or the players.

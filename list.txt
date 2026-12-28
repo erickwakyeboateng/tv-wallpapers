@@ -17,3 +17,9 @@ capsule	Space capsule	Space	photo by SpaceX, Unsplash photo from before June 201
 dahlia	Pink dahlia	Flowers and art	photo by Tj Holowaychuk, Unsplash licence
 scarlet	Scarlet tree	Flowers and art	by axo1otl, from KDE Plasma wallpapers, licence CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0). Cropped, shaded and cut out for the clock, shared under the same licence
 rocket	Rocket landing	Flowers and art	by Louis Durrant, from KDE Plasma wallpapers, licence CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0). Cropped, shaded and cut out for the clock, shared under the same licence
+arsenal-champions	Champions 2025/26	Arsenal	photo by Chensiyuan, Wikimedia Commons, licence CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0). Cropped, shaded and cut out for the clock, shared under the same licence
+arsenal-saka	Bukayo Saka	Arsenal	photo by Chensiyuan, Wikimedia Commons, licence CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0). Cropped, shaded and cut out for the clock, shared under the same licence
+arsenal-rice	Declan Rice at the Emirates	Arsenal	photo by Timmy96, Wikimedia Commons, public domain (CC0)
+arsenal-emirates	The Emirates at night	Arsenal	photo by Ed g2s, Wikimedia Commons, licence CC BY-SA 3.0 (creativecommons.org/licenses/by-sa/3.0). Cropped, shaded and cut out for the clock, shared under the same licence
+arsenal-floodlights	Under the floodlights	Arsenal	photo by JiaqiDerKrasse, Wikimedia Commons, licence CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0). Cropped, shaded and cut out for the clock, shared under the same licence
+arsenal-henry	Thierry Henry statue	Arsenal	photo by Bryn Holmes, Geograph Britain and Ireland, licence CC BY-SA 2.0 (creativecommons.org/licenses/by-sa/2.0). Cropped, shaded and cut out for the clock, shared under the same licence

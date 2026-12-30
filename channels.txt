@@ -1,6 +1,5 @@
-#2
+#3
 Ghana	Pent TV	The Church of Pentecost, Accra	https://playlist.dacast.com/live/a72117af-d78e-7ffe-7c12-1af6cd4a8483-live-42172a86-494b-a866-498f-dbaff4b5e3c0/master.m3u8	https://yt3.googleusercontent.com/1IQB7TqoZqRtouaRg-dZtHvjtgIo1B6yJP0xOJbh_csBO18cCWG7W0U0RxzJ1JIy0XW9YkwhWg=s320-c-k-c0x00ffffff-no-rj
-Ghana	Resurrection TV	Christian television, Accra	https://1681360479.rsc.cdn77.org/1681360479/index.m3u8
 Ghana	Adinkra TV	Ghanaian shows and films	https://59d39900ebfb8.streamlock.net/adinkratvny/adinkratvny/playlist.m3u8
 Latter-day Saints	General Conference	Talks from the last four conferences	shows:conf	https://www.churchofjesuschrist.org/imgs/09ryp3oh9jud4bafn50t4fe1s32oyqmokndl121b/full/!320,320/0/default
 Latter-day Saints	BYUtv	Family shows from Brigham Young University, live	https://d13j8jpstr8iqz.cloudfront.net/BYUtv.m3u8	https://www.byutv.org/byutv/icon.png
@@ -19,7 +18,6 @@ News	France 24	World news in English	https://live.france24.com/hls/live/2037218-
 News	Euronews	European and world news	https://cdn-euronews.akamaized.net/live/eds/euronews-en/25002/index.m3u8	https://yt3.googleusercontent.com/8MyE7rxMBfLZOpYkJVJFm1C8I9jxbceBbOJS9OhrepZMVGxGV-OEJU-UdLOew_qR_l-knETWeu4=s320-c-k-c0x00ffffff-no-rj
 News	TRT World	World news from Türkiye	https://tv-trtworld.medya.trt.com.tr/master.m3u8	https://yt3.googleusercontent.com/luLQWmGFG4iDC1U_2JlzZ1mquci_sUdfZfFl4eWgBkDpW6tvZT0MEA4c4JebJdi9hCo518q1=s320-c-k-c0x00ffffff-no-rj
 Faith	Pent TV	The Church of Pentecost, Accra	https://playlist.dacast.com/live/a72117af-d78e-7ffe-7c12-1af6cd4a8483-live-42172a86-494b-a866-498f-dbaff4b5e3c0/master.m3u8	https://yt3.googleusercontent.com/1IQB7TqoZqRtouaRg-dZtHvjtgIo1B6yJP0xOJbh_csBO18cCWG7W0U0RxzJ1JIy0XW9YkwhWg=s320-c-k-c0x00ffffff-no-rj
-Faith	Resurrection TV	Christian television, Accra	https://1681360479.rsc.cdn77.org/1681360479/index.m3u8
 Sports	Real Madrid TV	Matches and stories, in English	https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8	https://yt3.googleusercontent.com/iB9ZyQdXw182tt5ZROGzrrzddSPTYV624N0TzBJxIm89720xMz_2uc8IKlJK6XyFC5lFyV7mfw=s320-c-k-c0x00ffffff-no-rj
 Kids and culture	Akili Kids!	Children’s television from Kenya	https://m6.livecdn.io/akilikids.co.ke/akilikids.smil/playlist.m3u8
 Kids and culture	Arirang	Music, food and shows from Korea	https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8

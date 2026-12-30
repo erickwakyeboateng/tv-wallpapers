@@ -1,24 +1,25 @@
-#1
+#2
 Ghana	Pent TV	The Church of Pentecost, Accra	https://playlist.dacast.com/live/a72117af-d78e-7ffe-7c12-1af6cd4a8483-live-42172a86-494b-a866-498f-dbaff4b5e3c0/master.m3u8	https://yt3.googleusercontent.com/1IQB7TqoZqRtouaRg-dZtHvjtgIo1B6yJP0xOJbh_csBO18cCWG7W0U0RxzJ1JIy0XW9YkwhWg=s320-c-k-c0x00ffffff-no-rj
 Ghana	Resurrection TV	Christian television, Accra	https://1681360479.rsc.cdn77.org/1681360479/index.m3u8
 Ghana	Adinkra TV	Ghanaian shows and films	https://59d39900ebfb8.streamlock.net/adinkratvny/adinkratvny/playlist.m3u8
-Ghana	JoyNews	News around the clock	https://www.youtube.com/channel/UChd1DEecCRlxaa0-hvPACCw	https://yt3.googleusercontent.com/xjfSpcGICUnjlJtY027eSczLGVN-Le9gxsPf4U08kYfD2AyiWxy2HpoXJ-LwY9DyLiRAo51l7Q=s320-c-k-c0x00ffffff-no-rj
-Ghana	TV3 Ghana	News and entertainment	https://www.youtube.com/channel/UC9VSDs4ZXo3sjOoPkmW2iRQ	https://yt3.googleusercontent.com/x173VoOKqQKctDhVxdSemn-xR3eKqj2AIEnICRjyAamXZrUxG1OWK99jxkaVX6HG_jIWGVGsvw=s320-c-k-c0x00ffffff-no-rj
-Ghana	UTV Ghana	News and entertainment	https://www.youtube.com/channel/UCA2f1lPcwYpBKA4JBMBHDSQ	https://yt3.googleusercontent.com/ytc/AIdro_l0CJt95ofObzX9AxxORlJOvz2OgWAzaedikWnHlURiVME=s320-c-k-c0x00ffffff-no-rj
-Ghana	Joy Prime	Lifestyle and entertainment	https://www.youtube.com/channel/UC9hyY_wWSJnkUKPfrfOP4dQ	https://yt3.googleusercontent.com/n2Wm0mM6bV3dqYF8OIYsoKEL56gFpqLF2BSzMK8_FTuPyxjmbit9585vQSCsHqB3v6kRq3C_rw=s320-c-k-c0x00ffffff-no-rj
-Ghana	Metro TV	News and talk	https://www.youtube.com/channel/UCxIRHsgOnO7-bLaIfvSr8Mw	https://yt3.googleusercontent.com/ucJ0UAVsP53ss9Fuk7sKwrJPE6fDb68yuRMCb5sJBFGz8rZ6wf6P447o6TVi4a1y4lvKPO4-=s320-c-k-c0x00ffffff-no-rj
+Latter-day Saints	General Conference	Talks from the last four conferences	shows:conf	https://www.churchofjesuschrist.org/imgs/09ryp3oh9jud4bafn50t4fe1s32oyqmokndl121b/full/!320,320/0/default
+Latter-day Saints	BYUtv	Family shows from Brigham Young University, live	https://d13j8jpstr8iqz.cloudfront.net/BYUtv.m3u8	https://www.byutv.org/byutv/icon.png
+Latter-day Saints	Music & the Spoken Word	The Tabernacle Choir, every week	shows:msw	https://www.churchofjesuschrist.org/imgs/qbtx84a12cy3decy0hihsje1ussvb8oguxdvo6d1/full/!320,320/0/default
+Latter-day Saints	Life of Christ	The Bible Videos	shows:christ	https://www.churchofjesuschrist.org/imgs/9ccfb3c8ef7fea7a770436bbd7e7e0573c307f97/full/!320,320/0/default
+Latter-day Saints	Book of Mormon Videos	The whole story, scene by scene	shows:bom	https://www.churchofjesuschrist.org/imgs/1779b6aeb542dc7a21c5efa437d911a2bc45035d/full/!320,320/0/default
+Latter-day Saints	Church music	Songs and music videos	shows:music	https://www.churchofjesuschrist.org/imgs/05pxxfirdn233cvmwer4skbrihhipufeq2c5qpko/full/!320,320/0/default
+Latter-day Saints	Children	Songs and stories for the little ones	shows:kids	https://www.churchofjesuschrist.org/imgs/4e52223982f1f29b731a77e7632cfc730aa97290/full/!320,320/0/default
+Latter-day Saints	Inspiration	Short films and true stories	shows:life	https://www.churchofjesuschrist.org/imgs/48mh58vhkvyyief6y83w04gx9exl3z6gyedzcg3b/full/!320,320/0/default
+Latter-day Saints	Devotionals	For young adults and youth	shows:dev	https://www.churchofjesuschrist.org/imgs/oxnjd4z5iffuqfh6k8tpy7z9rum4c9hvd689gc1f/full/!320,320/0/default
+Latter-day Saints	Christmas	Devotionals and carols	shows:xmas	https://www.churchofjesuschrist.org/imgs/11d114a8024d95ff9de8b9489da7ac6f47075698/full/!320,320/0/default
 News	Al Jazeera English	World news	https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8	https://yt3.googleusercontent.com/XsTga3Nsfc1E6ZgC6HfHfzTG_3zhuZleOnsKxSK2aILMjwkkIm-0vdALFaU-yt0Lw07iLtbSifk=s320-c-k-c0x00ffffff-no-rj
 News	Africanews	News from across Africa	https://cdn-euronews.akamaized.net/live/eds/africanews-en/25049/index.m3u8	https://yt3.googleusercontent.com/supFnsx-hsuLdP_Dvj4uJoT_LpvM5_9ctZRwZ_IdiI5GbVjI1BjXhEToXMuxRCmPKXmh44iQnA=s320-c-k-c0x00ffffff-no-rj
 News	DW English	World news from Germany	https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8	https://yt3.googleusercontent.com/NSOdTQTWlqMy8O_j32dx-ftfTCHMOt04Hm7KZ4pfAK6-eQzQSZMWvvss90kG8KQfJ7iNP3phyA=s320-c-k-c0x00ffffff-no-rj
 News	France 24	World news in English	https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_2300.m3u8 https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_2300.m3u8	https://yt3.googleusercontent.com/ytc/AIdro_n_QTJ5-GLGnftQFkb7Kp36W2eBH3H-7ZqTQxzFkkqGrIE=s320-c-k-c0x00ffffff-no-rj
 News	Euronews	European and world news	https://cdn-euronews.akamaized.net/live/eds/euronews-en/25002/index.m3u8	https://yt3.googleusercontent.com/8MyE7rxMBfLZOpYkJVJFm1C8I9jxbceBbOJS9OhrepZMVGxGV-OEJU-UdLOew_qR_l-knETWeu4=s320-c-k-c0x00ffffff-no-rj
 News	TRT World	World news from Türkiye	https://tv-trtworld.medya.trt.com.tr/master.m3u8	https://yt3.googleusercontent.com/luLQWmGFG4iDC1U_2JlzZ1mquci_sUdfZfFl4eWgBkDpW6tvZT0MEA4c4JebJdi9hCo518q1=s320-c-k-c0x00ffffff-no-rj
-News	NHK World	News and culture from Japan	https://www.youtube.com/channel/UCSPEjw8F2nQDtmUKPFNF7_A	https://yt3.googleusercontent.com/ytc/AIdro_m9YDtPWqgZW91_-QTdsVWLbnR0ZQ1BaHX38ZcSRVGnfd0=s320-c-k-c0x00ffffff-no-rj
-Faith	The Church of Jesus Christ	Of Latter-day Saints	https://www.youtube.com/channel/UCdNjexbIS_NKJC4ZRwKf9ag	https://yt3.googleusercontent.com/YGpt8nnMI2nQp45nn3SHxkesbt99p6vesvZD77J8Qa5SZlVd0jf8OYvHJyOUgz-YBx3YGJQU=s320-c-k-c0x00ffffff-no-rj
-Faith	The Tabernacle Choir	Music & the Spoken Word	https://www.youtube.com/channel/UCiAkukrUIRCwaLaFx_MJq7Q	https://yt3.googleusercontent.com/t3DRJ6WFZueUdDNJUA5Ay6JBa6_saVDA1aWAkBHFYW-ErNyLHXjMUeWP0_jvV-c1rr6N_hDzGw=s320-c-k-c0x00ffffff-no-rj
 Faith	Pent TV	The Church of Pentecost, Accra	https://playlist.dacast.com/live/a72117af-d78e-7ffe-7c12-1af6cd4a8483-live-42172a86-494b-a866-498f-dbaff4b5e3c0/master.m3u8	https://yt3.googleusercontent.com/1IQB7TqoZqRtouaRg-dZtHvjtgIo1B6yJP0xOJbh_csBO18cCWG7W0U0RxzJ1JIy0XW9YkwhWg=s320-c-k-c0x00ffffff-no-rj
 Faith	Resurrection TV	Christian television, Accra	https://1681360479.rsc.cdn77.org/1681360479/index.m3u8
 Sports	Real Madrid TV	Matches and stories, in English	https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8	https://yt3.googleusercontent.com/iB9ZyQdXw182tt5ZROGzrrzddSPTYV624N0TzBJxIm89720xMz_2uc8IKlJK6XyFC5lFyV7mfw=s320-c-k-c0x00ffffff-no-rj
-Sports	Arsenal	Goals, interviews and training	https://www.youtube.com/channel/UCpryVRk_VDudG8SHXgWcG0w	https://yt3.googleusercontent.com/by6tuBgH_ac4OG2mKjc-LLP25WmDjPn81i0XG1BpOvEZUmfMxPN2MgFRcmtAyl9nMfPY_LXgIOk=s320-c-k-c0x00ffffff-no-rj
 Kids and culture	Akili Kids!	Children’s television from Kenya	https://m6.livecdn.io/akilikids.co.ke/akilikids.smil/playlist.m3u8
 Kids and culture	Arirang	Music, food and shows from Korea	https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
